@@ -24,7 +24,7 @@
   "profiles": { "code": "Kpex", "title": "Who uses Kpex, and for what", "intro": "Pending in-house video.", "file": "Kpex_User_Profiles", "secs": 0, "pending": true },
   "signup": { "code": "Kpex", "title": "Access and sign-up", "intro": "Pending in-house video.", "file": "Kpex_Access_Signup", "secs": 0, "pending": true },
   "dashboard": { "code": "Kpex", "title": "The dashboard", "intro": "Pending in-house video.", "file": "Kpex_Dashboard", "secs": 0, "pending": true },
-  "ptypes": { "code": "Kpex", "title": "Profile types", "intro": "Pending in-house video.", "file": "Kpex_Profile_Types", "secs": 0, "pending": true },
+  "ptypes": { "code": "Kpex", "title": "Profile types", "intro": "The four Kpex profiles — Consultant/Estimator, Owner/Operator, Vendor and Data Partner — and how the sidebar changes with each.", "file": "Kpex_Profile_Types", "secs": 191 },
   "aace": { "code": "Kpex", "title": "AACE classes in Kpex", "intro": "Pending in-house video.", "file": "Kpex_AACE_Classes", "secs": 0, "pending": true },
   "toolclass": { "code": "Kpex", "title": "Which tool at each class", "intro": "Pending in-house video.", "file": "Kpex_Tool_Per_Class", "secs": 0, "pending": true },
   "wizard": { "code": "Kpex", "title": "The Estimate Wizard", "intro": "Pending in-house video.", "file": "Kpex_Estimate_Wizard", "secs": 0, "pending": true },
