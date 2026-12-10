@@ -30,7 +30,7 @@
   "wizard": { "code": "Kpex", "title": "The Estimate Wizard", "intro": "Pending in-house video.", "file": "Kpex_Estimate_Wizard", "secs": 0, "pending": true },
   "monitor": { "code": "Kpex", "title": "Global CAPEX Monitor", "intro": "Pending in-house video.", "file": "Kpex_CAPEX_Monitor", "secs": 0, "pending": true },
   "preports": { "code": "Kpex", "title": "The three portfolio reports", "intro": "Pending in-house video.", "file": "Kpex_Portfolio_Reports", "secs": 0, "pending": true },
-  "exchange": { "code": "Kpex", "title": "Kpex Exchange: the marketplace", "intro": "Pending in-house video.", "file": "Kpex_Exchange", "secs": 0, "pending": true },
+  "exchange": { "code": "Kpex", "title": "Kpex Exchange", "intro": "The marketplace behind the prices: product catalogue, vendors, RFQs, and how a vendor quote tightens your estimate. Available from the Enterprise plan.", "file": "Kpex_Exchange", "secs": 87 },
   "support": { "code": "Kpex", "title": "Support & Knowledge Library", "intro": "Pending in-house video.", "file": "Kpex_Support_Knowledge", "secs": 0, "pending": true },
   "benefit": { "code": "Kpex", "title": "Your student benefit", "intro": "Pending in-house video.", "file": "Kpex_Student_Benefit", "secs": 0, "pending": true },
   "a": {
