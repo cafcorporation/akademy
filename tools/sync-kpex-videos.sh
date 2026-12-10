@@ -15,7 +15,7 @@ SRC="${KPEX_VIDEOS:-../Kpex-AI/Kpex2G/public/videos/modules}"
 DEST="${AKDEMY_WP:-/var/www/akdemy}/wp-content/uploads/kpex-videos"
 LIST=courses/kpex-user-course/video/kpex-navigation-videos.json
 
-files=$(node -e "const d=require('./$LIST');for(const v of Object.values(d))for(const s of ['.mp4','.jpg','_EN.vtt','_ES.vtt'])console.log(v.file+s)")
+files=$(node -e "const d=require('./$LIST');for(const v of Object.values(d)){if(v.pending)continue;for(const s of ['.mp4','.jpg','_EN.vtt','_ES.vtt'])console.log(v.file+s)}")
 missing=0
 for f in $files; do [ -f "$SRC/$f" ] || { echo "✖ falta $SRC/$f"; missing=1; }; done
 [ $missing -eq 0 ] || exit 1

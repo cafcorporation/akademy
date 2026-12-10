@@ -21,7 +21,15 @@ const VIMEO = {
 
 // lesson id → videos, in viewing order
 const MAP = {
+  '0.1': ['welcome'],          // placeholder (pending in-house video)
   '1.2': ['2g', '1g'],
+  '1.3': ['profiles'],         // placeholder
+  '2.1': ['signup'],           // placeholder
+  '2.2': ['dashboard'],        // placeholder
+  '2.3': ['ptypes'],           // placeholder
+  '3.1': ['aace'],             // placeholder
+  '3.2': ['toolclass'],        // placeholder
+  '4.1': ['wizard'],           // placeholder
   '4.2': ['vimeo:class4'],
   '4.3': ['reports'],
   '4.4': ['vimeo:class5'],
@@ -33,6 +41,11 @@ const MAP = {
   '6.2': ['z4'],
   '6.3': ['z5'],
   '6.4': ['z6'],
+  '7.1': ['monitor'],          // placeholder
+  '7.2': ['preports'],         // placeholder
+  '7.3': ['exchange'],         // placeholder
+  '8.1': ['support'],          // placeholder
+  '8.2': ['benefit'],          // placeholder
 };
 
 const T = {
@@ -71,10 +84,12 @@ for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.md'))) {
   let md = fs.readFileSync(file, 'utf8');
   md = md.replace(new RegExp(`\\n?${ISTART}[\\s\\S]*?${IEND}\\n?`), '\n');  // remove a previous intro
   md = md.replace(new RegExp(`\\n?${START}[\\s\\S]*?${END}\\n?`), '\n');    // remove a previous gallery
-  if (!MAP[id]) { fs.writeFileSync(file, md); continue; }
+  // Skip videos not yet produced (catalogue entry flagged `pending`), so placeholders never render a broken player.
+  const keys = (MAP[id] || []).filter(k => k.startsWith('vimeo:') || (cat[k] && !cat[k].pending));
+  if (!keys.length) { fs.writeFileSync(file, md); continue; }
 
   // The lesson's primary video becomes the top intro (full-width); any extras stay in the bottom gallery.
-  const [intro, ...rest] = MAP[id];
+  const [intro, ...rest] = keys;
   const introFig = block(intro).replace('class="kpex-vid"', 'class="kpex-vid kpex-intro"');
   const introSec = `${ISTART}\n${introFig}\n${IEND}\n`;
   const fm = md.match(/^(---\n[\s\S]*?\n---\n)/);                           // insert right after the front matter
