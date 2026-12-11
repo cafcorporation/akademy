@@ -28,11 +28,11 @@ const MAP = {
   '2.2': ['dashboard', 'projsetup'],     // + extra: guía 02_Proyectos (projsetup es intro hasta que exista el video dashboard)
   '2.3': ['ptypes'],           // placeholder
   '3.1': ['aace'],             // placeholder
-  '3.2': ['toolclass'],        // placeholder
+  '3.2': ['toolclass', 'class32wt'],     // + Class 3/2 walkthrough (class32wt es intro hasta que se grabe el video toolclass)
   '4.1': ['wizard'],           // placeholder
-  '4.2': ['vimeo:class4'],
+  '4.2': ['class4wt'],         // self-hosted Class 4 walkthrough (reemplaza vimeo:class4)
   '4.3': ['reports', 'unitsess'],        // + extra: guía 07_Equivalencias_y_sesion
-  '4.4': ['vimeo:class5'],
+  '4.4': ['class5wt'],         // self-hosted Class 5 walkthrough (reemplaza vimeo:class5)
   '5.1': ['a', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6'],
   '5.2': ['b', 'b1', 'b2', 'b3', 'b4'],
   '5.3': ['c', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6'],
