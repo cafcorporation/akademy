@@ -35,10 +35,10 @@ const MAP = {
   '4.4': ['class5wt'],         // self-hosted Class 5 walkthrough (reemplaza vimeo:class5)
   '5.1': ['a', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6'],
   '5.2': ['b', 'b1', 'b2', 'b3', 'b4'],
-  '5.3': ['c', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6'],
+  '5.3': ['c', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'onwind', 'offwind'],  // + ejemplos de facility (wind)
   '5.4': ['d', 'd1', 'e', 'e11', 'e12', 'e2', 'e3', 'e4', 'e5'],
   '6.1': ['z', 'z1', 'z2', 'z3'],
-  '6.2': ['z4'],
+  '6.2': ['z4', 'lfici'],      // + walkthrough LFI & Cost Index
   '6.3': ['z5'],
   '6.4': ['z6'],
   '7.1': ['monitor'],          // placeholder

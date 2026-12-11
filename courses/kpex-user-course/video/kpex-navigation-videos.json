@@ -39,6 +39,9 @@
   "class5wt": { "code": "Kpex", "title": "Class 5 estimate — walkthrough", "intro": "A full Class 5 estimate from a capacity curve, end to end.", "file": "Kpex2G_Walkthrough_Class5", "secs": 121 },
   "class4wt": { "code": "Kpex", "title": "Class 4 estimate — walkthrough", "intro": "Class 4: the equipment list, the ISBL bulk and the installation crews.", "file": "Kpex2G_Walkthrough_Class4", "secs": 144 },
   "class32wt": { "code": "Kpex", "title": "Class 3 & 2 — walkthrough", "intro": "Class 3 and 2: the WBS, procurement and the control baseline.", "file": "Kpex2G_Walkthrough_Class3_Class2", "secs": 112 },
+  "lfici": { "code": "Kpex", "title": "Location Factor & Cost Index", "intro": "How Z.4 moves a cost to your country and Z.5 escalates it to today, end to end.", "file": "Kpex_LFI_CostIndex", "secs": 152 },
+  "onwind": { "code": "Kpex", "title": "Module C · Onshore Wind", "intro": "A facility example: estimating an onshore wind farm with the Module C model.", "file": "Kpex_Onshore_Wind", "secs": 233 },
+  "offwind": { "code": "Kpex", "title": "Module C · Offshore Wind", "intro": "A facility example: estimating an offshore wind farm with the Module C model.", "file": "Kpex_Offshore_Wind", "secs": 263, "pending": true },
   "a": {
     "code": "Module A",
     "title": "Process Plant Components",
