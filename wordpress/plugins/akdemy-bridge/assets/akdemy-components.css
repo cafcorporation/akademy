@@ -209,7 +209,7 @@
 @media (max-width: 760px) { .kpex-vids { grid-template-columns: minmax(0, 1fr); } }
 
 /* Top intro video: the lesson's primary module tour, shown full-width above the text (not in the grid). */
-.kpex-vid.kpex-intro { max-width: 900px; margin: 2px 0 26px; }
+.kpex-vid.kpex-intro { max-width: 100%; margin: 2px 0 26px; }
 
 /* Cross-reference to a KPEX Cost Intelligence report — an optional sales pointer at the foot of a lesson. */
 .kpex-report-ref { margin: 32px 0 6px; padding: 20px 22px; background: var(--akdemy-cream); border: 1.5px solid var(--akdemy-line); border-left: 4px solid var(--akdemy-orange); border-radius: 12px; }
