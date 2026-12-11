@@ -22,16 +22,16 @@ const VIMEO = {
 // lesson id → videos, in viewing order
 const MAP = {
   '0.1': ['welcome'],          // placeholder (pending in-house video)
-  '1.2': ['2g', '1g'],
+  '1.2': ['2g', '1g', 'menuapps'],       // + extra: guía 01_Menu_y_apps
   '1.3': ['profiles'],         // placeholder
   '2.1': ['signup'],           // placeholder
-  '2.2': ['dashboard'],        // placeholder
+  '2.2': ['dashboard', 'projsetup'],     // + extra: guía 02_Proyectos (projsetup es intro hasta que exista el video dashboard)
   '2.3': ['ptypes'],           // placeholder
   '3.1': ['aace'],             // placeholder
   '3.2': ['toolclass'],        // placeholder
   '4.1': ['wizard'],           // placeholder
   '4.2': ['vimeo:class4'],
-  '4.3': ['reports'],
+  '4.3': ['reports', 'unitsess'],        // + extra: guía 07_Equivalencias_y_sesion
   '4.4': ['vimeo:class5'],
   '5.1': ['a', 'a1', 'a2', 'a3', 'a4', 'a5', 'a6'],
   '5.2': ['b', 'b1', 'b2', 'b3', 'b4'],

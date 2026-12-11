@@ -33,6 +33,9 @@
   "exchange": { "code": "Kpex", "title": "Kpex Exchange", "intro": "The marketplace behind the prices: product catalogue, vendors, RFQs, and how a vendor quote tightens your estimate. Available from the Enterprise plan.", "file": "Kpex_Exchange", "secs": 87 },
   "support": { "code": "Kpex", "title": "Support & Knowledge Library", "intro": "Pending in-house video.", "file": "Kpex_Support_Knowledge", "secs": 0, "pending": true },
   "benefit": { "code": "Kpex", "title": "Your student benefit", "intro": "Pending in-house video.", "file": "Kpex_Student_Benefit", "secs": 0, "pending": true },
+  "menuapps": { "code": "Kpex", "title": "The menu and the Kpex apps", "intro": "A guided tour of the side menu: projects, estimates, the Kpex apps (2G, 1G, ISBL), the support tools and Ctrl-K.", "file": "Kpex_Menu_Apps", "secs": 90 },
+  "projsetup": { "code": "Kpex", "title": "Projects, country and currency", "intro": "Create a project, pick its country — which sets the Location Factor and the currency — and follow its Class 5 to 2 progression.", "file": "Kpex_Projects", "secs": 87 },
+  "unitsess": { "code": "Kpex", "title": "Units, equivalents and the session", "intro": "The metric/imperial toggle and physical equivalents, the Kpex 1G session, and the branded report.", "file": "Kpex_Units_Session", "secs": 91 },
   "a": {
     "code": "Module A",
     "title": "Process Plant Components",
