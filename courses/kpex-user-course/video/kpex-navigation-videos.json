@@ -25,7 +25,7 @@
   "signup": { "code": "Kpex", "title": "Access and sign-up", "intro": "Pending in-house video.", "file": "Kpex_Access_Signup", "secs": 0, "pending": true },
   "dashboard": { "code": "Kpex", "title": "The dashboard: your command centre", "intro": "The three zones of the Kpex dashboard — the sidebar, the main area and the top bar — and why a lock is just another tier.", "file": "Kpex_Dashboard", "secs": 173 },
   "ptypes": { "code": "Kpex", "title": "Profile types", "intro": "The four Kpex profiles — Consultant/Estimator, Owner/Operator, Vendor and Data Partner — and how the sidebar changes with each.", "file": "Kpex_Profile_Types", "secs": 191 },
-  "aace": { "code": "Kpex", "title": "AACE classes in Kpex", "intro": "Pending in-house video.", "file": "Kpex_AACE_Classes", "secs": 0, "pending": true },
+  "aace": { "code": "Kpex", "title": "AACE classification in Kpex", "intro": "The AACE 18R-97 classes (5 to 2), the accuracy ranges, why they are asymmetric, and the mapping to the PMI/PMBOK techniques.", "file": "Kpex_AACE_Classes", "secs": 144 },
   "toolclass": { "code": "Kpex", "title": "Which tool at each class", "intro": "Pending in-house video.", "file": "Kpex_Tool_Per_Class", "secs": 0, "pending": true },
   "wizard": { "code": "Kpex", "title": "The Estimate Wizard", "intro": "Pending in-house video.", "file": "Kpex_Estimate_Wizard", "secs": 0, "pending": true },
   "monitor": { "code": "Kpex", "title": "Global CAPEX Monitor", "intro": "Pending in-house video.", "file": "Kpex_CAPEX_Monitor", "secs": 0, "pending": true },
